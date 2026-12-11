@@ -12,6 +12,8 @@
     <nav class="nav" aria-label="Головна навігація">
       <a class="logo" href="#top">Школа ШІ</a>
       <div class="nav-links">
+        <a href="#about">Про курс</a>
+        <a href="#how">Як отримати сертифікат</a>
         <a href="#program">Програма</a>
         <a href="#final">Фінал</a>
       </div>
@@ -21,39 +23,41 @@
   <main id="top">
     <section class="hero">
       <div class="hero-content">
-        <p class="eyebrow">НН ІПСА · кафедра штучного інтелекту</p>
+        <p class="eyebrow">НН ІПСА · КАФЕДРА ШТУЧНОГО ІНТЕЛЕКТУ</p>
         <h1>Школа штучного інтелекту</h1>
-        <p class="hero-text">
-          14 коротких відео, які допоможуть зрозуміти, як працює ШІ і як почати ним користуватися.
-        </p>
+        <p class="hero-subtitle">Зазирніть за лаштунки ШІ</p>
+        <p class="hero-text">Зрозумійте, як він працює. Дізнайтеся, як навчаються машини. Створіть свою першу модель.</p>
         <div class="hero-actions">
           <a class="button primary" href="#program">Почати курс</a>
+          <a class="button secondary" href="#how">Як отримати сертифікат</a>
         </div>
       </div>
-
       <aside class="course-summary" aria-label="Коротко про курс">
-        <div>
-          <span class="summary-number">4</span>
-          <span class="summary-label">модулі</span>
-        </div>
-        <div>
-          <span class="summary-number">14</span>
-          <span class="summary-label">відео</span>
-        </div>
-        <div>
-          <span class="summary-number">3+ год</span>
-          <span class="summary-label">навчання</span>
-        </div>
+        <div class="summary-item"><span class="summary-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><strong>3 академічні години</strong><small>Навчання у власному темпі</small></div></div>
+        <div class="summary-item"><span class="summary-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></span><div><strong>Відеоуроки та демонстрації</strong><small>4 модулі · 14 відео</small></div></div>
+        <div class="summary-item"><span class="summary-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/><path d="M6 9v3h12V9M12 12v3"/></svg></span><div><strong>Власний ШІ-проєкт</strong><small>Google Teachable Machine</small></div></div>
+        <div class="summary-item"><span class="summary-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8 14-2 7 6-3 6 3-2-7"/></svg></span><div><strong>Іменний сертифікат</strong><small>Після успішного завершення</small></div></div>
       </aside>
     </section>
 
-    <section class="section intro">
-      <div>
-        <h2>Для кого цей курс</h2>
-        <p>
-          Для школярів, студентів, початківців і всіх, хто хоче розібратися з ШІ
-          без складної математики.
-        </p>
+    <section id="about" class="section intro">
+      <h2>Для кого цей курс</h2>
+      <p>Для школярів, студентів, початківців і всіх, хто хоче розібратися з ШІ без складної математики.</p>
+    </section>
+
+    <section id="how" class="section how-section">
+      <div class="how-card">
+        <h2>Як пройти курс та отримати сертифікат?</h2>
+        <ol class="how-steps">
+          <li><span class="step-number" aria-hidden="true">01</span><p>Послідовно перегляньте відеоуроки курсу.</p></li>
+          <li><span class="step-number" aria-hidden="true">02</span><p>Виконайте фінальний мініпроєкт: навчіть і протестуйте власну модель штучного інтелекту за допомогою Google Teachable Machine.</p></li>
+          <li><span class="step-number" aria-hidden="true">03</span><p>Успішно пройдіть підсумкове тестування.</p></li>
+          <li><span class="step-number" aria-hidden="true">04</span><p>Отримайте іменний сертифікат Школи штучного інтелекту IASA Open Academy.</p></li>
+        </ol>
+        <div class="how-note">
+          <p>Навчання відбувається у зручному для вас темпі та не потребує попередніх знань із програмування.</p>
+          <strong>Обсяг курсу: 3 академічні години.</strong>
+        </div>
       </div>
     </section>
 
@@ -73,10 +77,10 @@
           <div class="lessons">
             <div class="lesson video-lesson">
               <div class="video-frame">
-                <iframe src="https://www.youtube.com/embed/K5yRqa74OtM" title="1.1 ШІ навколо тебе" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/K5yRqa74OtM" title="1.1 ШІ навколо нас" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
               </div>
               <a class="lesson-text" href="https://youtu.be/K5yRqa74OtM" target="_blank" rel="noopener">
-              <span>1.1 ШІ навколо тебе</span>
+              <span>1.1 ШІ навколо нас</span>
               <small>Netflix, TikTok, Google Maps — все це ШІ.</small>
               </a>
             </div>
@@ -146,10 +150,10 @@
             </div>
             <div class="lesson video-lesson">
               <div class="video-frame">
-                <iframe src="https://www.youtube.com/embed/hzEyjBTFOwM" title="2.4 Покажи мені дані!" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/hzEyjBTFOwM" title="2.4 Покажіть мені дані!" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
               </div>
               <a class="lesson-text" href="https://youtu.be/hzEyjBTFOwM" target="_blank" rel="noopener">
-              <span>2.4 Покажи мені дані!</span>
+              <span>2.4 Покажіть мені дані!</span>
               <small>Чому дані — це основа сучасного ШІ.</small>
               </a>
             </div>
@@ -197,14 +201,14 @@
             <span class="module-number">Модуль 4</span>
             <span class="module-duration">3 відео</span>
           </div>
-          <h3>Спробуй сам</h3>
+          <h3>Від теорії до практики</h3>
           <div class="lessons">
             <div class="lesson video-lesson">
               <div class="video-frame">
-                <iframe src="https://www.youtube.com/embed/H7xFKJa7WyY" title="4.1 Чому ШІ іноді відповідає зовсім не так, як ти хочеш?" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/H7xFKJa7WyY" title="4.1 Чому ШІ іноді відповідає зовсім не так, як ви хочете?" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
               </div>
               <a class="lesson-text" href="https://youtu.be/H7xFKJa7WyY" target="_blank" rel="noopener">
-                <span>4.1 Чому ШІ іноді відповідає зовсім не так, як ти хочеш?</span>
+                <span>4.1 Чому ШІ іноді відповідає зовсім не так, як ви хочете?</span>
                 <small>Як правильно розмовляти з ШІ.</small>
               </a>
             </div>
@@ -242,7 +246,7 @@
         <div class="final-panel">
           <h3>Фінальне тестування</h3>
           <p>
-            Після перегляду відео пройди коротке тестування, щоб перевірити розуміння основних тем курсу.
+            Після перегляду відео пройдіть коротке тестування, щоб перевірити розуміння основних тем курсу.
           </p>
           <a class="button primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdKLm9bPhzzcA9uW3yi0zfvAy0IcVxfGga2drvWGQsA8kkarA/viewform?usp=dialog" target="_blank" rel="noopener">Пройти тестування</a>
         </div>
